@@ -1,5 +1,5 @@
 # A function that compiles GLua and returns a function.  
 ## Arguments  
-### Code string   
+### 1. Code string   
 ## Returns  
-### function  
+### 1. function  
